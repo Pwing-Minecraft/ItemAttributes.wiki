@@ -30,4 +30,4 @@ By using the `/items slot bind` command, you can bind a slot to an item. Keep in
 ## Removing Slots
 Removing slots can be done by using the `/items slot remove <index>` command.
 
-To see which slots currently exist at an index, simply run `/items slot` while holding an item to see the indexes. Then just run the above command with the number given.
+To see which slots currently exist at an index, simply run `/items slot` while holding an item to see the indexes. Then just run the above command with the number from the list.
