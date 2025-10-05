@@ -5,7 +5,7 @@ ItemAttributes has both a paid version and a free version. A comparison of the t
 No, both of these versions are old and negatively impact the level of quality we seek to offer with the ItemAttributes plugin. As of now, only 1.21.3+ is supported. We recommend you move up to 1.21 as it's very stable and supports nearly all modern plugins.
 
 ### Do I need to install any dependencies or other plugins for ItemAttributes to work?
-A: Nope. ItemAttributes runs all on its own without any other plugins. However, it does hook into other plugins in some scenarios if they are found.
+Nope. ItemAttributes runs all on its own without any other plugins. However, it does hook into other plugins in some scenarios if they are found.
 
 ### I want to change the messages in the plugin, how do I do that?
 There is a `messages.yml` file generated when using this plugin which allow for changing all user-facing messages. However, when using the Lite version, all attributes and tiers are built into the plugin, and cannot be changed. If using the Pro version though, these are all fully configurable in `attributes.yml` and `tiers.yml` respectively.
