@@ -1,0 +1,1 @@
+**This page is for how to create a new item using the item command. If using the Pro version, an easier setup using the Item Creator GUI Can be found [here](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Creator-GUI)**
