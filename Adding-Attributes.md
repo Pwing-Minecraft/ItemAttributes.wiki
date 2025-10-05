@@ -1,1 +1,0 @@
-**This page is for how to add attributes to items using the attributes command. If using the Pro version, an easier setup using the Item Creator GUI Can be found [here](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Creator-GUI)**
