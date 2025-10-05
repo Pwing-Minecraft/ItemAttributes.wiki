@@ -1,6 +1,6 @@
 **This page is for how to create socket gems using the items command. If using the Pro version, an easier setup using the Item Creator GUI Can be found [here](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Creator-GUI)**
 
-_This picks from the [Attributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Attributes) and [Item Slots](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Slots) tutorials._
+_This picks up from the [Attributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Attributes) and [Item Slots](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Slots) tutorials._
 
 ## Creating Socket Gems
 Socket gems are a feature which lets you bind attributes from one item on another. While referred to as "socket gems", any item can serve as a socket gem, or slot "creator". 
