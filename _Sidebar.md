@@ -1,0 +1,17 @@
+## Getting Started
+All items here are for both the **Lite** and **Pro** version
+- [Setting up ItemAttributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Setting-up-ItemAttributes)
+- [Frequently Asked Questions](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Frequently-Asked-Questions)
+- [Creating a New Item](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-a-New-Item)
+- [Adding Attributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Adding-Attributes)
+- [Socket Gems](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Socket-Gems)
+- [Modifying Item Templates](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Modifying-Item-Templates)
+- [Setting Item Tiers](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Setting-Item-Tiers)
+
+## Pro Version
+- [Creating Custom Attributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-Custom-Attributes)
+- [Creating Custom Tiers](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-Custom-Tiers)
+- [Set Bonuses](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Set-Bonuses)
+- [Generating Custom Items](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Generating-Custom-Items)
+- [Item Database](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Database)
+- [Item Creator GUI](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Creator-GUI)
