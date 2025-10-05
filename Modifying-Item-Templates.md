@@ -48,6 +48,19 @@ Controls how the lore is rendered. There are multiple lore renderers which contr
 - `header`: A line of text displayed above the configured lines. Only displays if `combine_bonuses` is set to `true`.
 - `footer`: A line of text displayed below the configured lines.
 
+A lore can have multiple lore renderers (as seen in the `equipment` example provided by the plugin), and these will render in the order they are specified. Creating a new lore renderer is as simple as adding a new entry to the list, with the lore render name (in lowercase) as the key. For example:
+```yml
+lore:
+  - attributes: # <-- Key is specified here
+      header: <yellow>Attributes:</yellow>
+      footer: " "
+  - slots: # <-- Key is specified here
+      header: <yellow>Accessory Slots:</yellow>
+      display: "<dark_gray>-</dark_gray> <gray>Slot:</gray> <white>%slot_info%</white>"
+      footer: " "
+      displayed-slot-types: [attribute, attribute_list]
+```
+
 ## Item Template Variables
 | Variable Name               | Description                                                                          | Format                |       
 |---------------------------- |------------------------------------------------------------------------------------- | --------------------- |
