@@ -17,8 +17,8 @@ All items here are for both the **Lite** and **Pro** version
 - [Attributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Attributes)
 - [Item Slots](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Slots)
 - [Socket Gems](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Socket-Gems)
-- [Modifying Item Templates](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Modifying-Item-Templates)
 - [Setting Item Tiers](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Setting-Item-Tiers)
+- [Modifying Item Templates](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Modifying-Item-Templates)
 
 ## Pro Version
 - [Creating Custom Attributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-Custom-Attributes)
