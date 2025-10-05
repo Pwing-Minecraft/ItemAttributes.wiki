@@ -6,9 +6,8 @@ Here you'll be able to find everything you need to know about using the Item Att
 
 ## Downloads
 **Compare:** Pro vs Lite
-
-Pro version: _(pending)_
-Lite version: https://modrinth.com/plugin/item-attributes 
+- Pro version: _(pending)_
+- Lite version: https://modrinth.com/plugin/item-attributes 
 
 ## Getting Started
 All items here are for both the **Lite** and **Pro** version
