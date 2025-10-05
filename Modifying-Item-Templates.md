@@ -19,7 +19,34 @@ General options for how an item with this template can be used.
 | render_vanilla_attributes | Whether vanilla attributes will be rendered for items with this template. | false         |
 
 ### Lore _(lore)_
-Controls how the lore is rendered.
+Controls how the lore is rendered. There are multiple lore renderers which control how various elements (i.e. attributes, armor sets, etc.) will render.
+
+**simple**: Renders a list of predefined lines.
+- `max-characters`: Sets how long each line can be before it wraps to the next line. Set to `-1` to disable.
+- `header`: A line of text displayed above the configured lines.
+- `footer`: A line of text displayed below the configured lines.
+- `range`: A list of lines to render in the lore.
+
+**attributes**: Renders all the attributes that are present on the item.
+- `sort_order`: Controls how attributes are displayed. Allowed values: `alphabetical`, `highest_first`.
+- `header`: A line of text displayed above the configured lines.
+- `footer`: A line of text displayed below the configured lines.
+
+**slots**; Renders all the slots that are present on the item.
+- `display`: The format and styling to render each slot with.
+- `displayed-slot-types`: The slot types that will be rendered with this renderer. Allowed values: `attribute`, `attribute_list`, `spell`.
+- `header`: A line of text displayed above the configured lines.
+- `footer`: A line of text displayed below the configured lines.
+
+**spacer**: Add lines of blank text to the lore.
+- `lines`: The number of lines to add.
+
+**set** _(Pro)_: Renders armor set information of the item.
+- `display`: The format and styling to render each set piece information with.
+- `combine_bonuses`: Whether the set bonuses should be displayed as a single combined line.
+- `bonus_header`: The header to apply over the bonus information.
+- `header`: A line of text displayed above the configured lines. Only displays if `combine_bonuses` is set to `true`.
+- `footer`: A line of text displayed below the configured lines.
 
 ## Item Template Variables
 | Variable Name               | Description                                                                          | Format                |       
