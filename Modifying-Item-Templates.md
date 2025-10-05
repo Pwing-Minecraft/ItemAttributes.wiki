@@ -19,7 +19,7 @@ General options for how an item with this template can be used.
 | render_vanilla_attributes | Whether vanilla attributes will be rendered for items with this template. | false         |
 
 ### Lore _(lore)_
-Controls how the lore is rendered. There are multiple lore renderers which control how various elements (i.e. attributes, armor sets, etc.) will render.
+Controls how the lore is rendered. There are multiple lore renderers which control how various elements (i.e. attributes, armor sets, etc.) will render. Additionally, you can control whether certain renderers are applied based on whether the item has certain data included.
 
 **simple**: Renders a list of predefined lines.
 - `max-characters`: Sets how long each line can be before it wraps to the next line. Set to `-1` to disable.
