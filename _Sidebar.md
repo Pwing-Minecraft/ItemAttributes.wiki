@@ -4,6 +4,7 @@
 - [Frequently Asked Questions](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Frequently-Asked-Questions)
 - [Creating a New Item](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-a-New-Item)
 - [Attributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Attributes)
+- [Item Slots](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Slots)
 - [Socket Gems](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Socket-Gems)
 - [Modifying Item Templates](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Modifying-Item-Templates)
 - [Setting Item Tiers](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Setting-Item-Tiers)
