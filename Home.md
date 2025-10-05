@@ -5,7 +5,7 @@
 Here you'll be able to find everything you need to know about using the Item Attributes plugin and how to configure it.
 
 ## Downloads
-**Compare:** Pro vs Lite
+[**Compare:** Pro vs Lite](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Pro-vs-Lite)
 - Pro version: _(pending)_
 - Lite version: https://modrinth.com/plugin/item-attributes 
 
