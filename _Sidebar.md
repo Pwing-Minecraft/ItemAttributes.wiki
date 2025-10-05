@@ -1,4 +1,5 @@
 ## Getting Started
+- [Pro vs Lite](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Pro-vs-Lite)
 - [Setting up ItemAttributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Setting-up-ItemAttributes)
 - [Frequently Asked Questions](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Frequently-Asked-Questions)
 - [Creating a New Item](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-a-New-Item)
