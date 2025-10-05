@@ -1,6 +1,6 @@
 **This page is for how to add attributes to items using the attributes command. If using the Pro version, an easier setup using the Item Creator GUI Can be found [here](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Creator-GUI)**
 
-_This picks from the [Creating a New Item](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-a-New-Item) tutorial, which covers how to create a new item with a template from ItemAttributes._
+_This picks up from the [Creating a New Item](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-a-New-Item) tutorial, which covers how to create a new item with a template from ItemAttributes._
 
 ## Built-in Attributes
 These are the attributes that come preinstalled with ItemAttributes. If using the Pro version, these can be modified and new ones can be created. See the [Creating Custom Attributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-Custom-Attributes) page for more info.
