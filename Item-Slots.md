@@ -11,7 +11,7 @@ In order to add a slot to an item, you simply need to run `/items slot add <type
 |--------------- |----------------------------- |----------------------------------------------------------- |
 | Attribute      | attribute                    | A slot which can hold a single attribute.                  |
 | Attribute List | attribute_list               | A slot which can hold multiple attributes.                 |
-| Spell.         | spell                        | An attribute which can hold a spell (requires MagicSpells) |
+| Spell          | spell                        | An attribute which can hold a spell (requires MagicSpells) |
 
 Upon adding a slot, it will show in your item as an empty accessory slot.
 
