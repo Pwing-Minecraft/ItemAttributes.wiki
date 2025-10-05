@@ -1,0 +1,1 @@
+**This page is for how to set tiers for items using the items command. If using the Pro version, an easier setup using the Item Creator GUI Can be found [here](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Creator-GUI)**
