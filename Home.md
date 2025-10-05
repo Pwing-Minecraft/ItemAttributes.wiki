@@ -28,4 +28,4 @@ All items here are for both the **Lite** and **Pro** version
 - [Item Creator GUI](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Creator-GUI)
 
 ### Need more help or interested in purchasing the plugin? Join us on Discord!
-[![Discord Link](https://proxy.spigotmc.org/4d8761753b3b0904dd737e1ba214f068cf642971?url=https%3A%2F%2Fvignette.wikia.nocookie.net%2Fpwing-races%2Fimages%2Fa%2Faa%2F521a9d9f42e19626151d17f1b6a38bb4d6c9f1d6.png%2Frevision%2Flatest%2Fscale-to-width-down%2F544%3Fcb%3D20190512033316)](https://discord.gg/7MRPQmt)
+[![Discord Link](https://proxy.spigotmc.org/4d8761753b3b0904dd737e1ba214f068cf642971/68747470733a2f2f7669676e657474652e77696b69612e6e6f636f6f6b69652e6e65742f7077696e672d72616365732f696d616765732f612f61612f353231613964396634326531393632363135316431376631623661333862623464366339663164362e706e672f7265766973696f6e2f6c61746573742f7363616c652d746f2d77696474682d646f776e2f3534343f63623d3230313930353132303333333136)](https://discord.gg/7MRPQmt)
