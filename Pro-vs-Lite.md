@@ -1,15 +1,3 @@
-| Feature List              | Lite            | Pro    |
-| --------                  | :----:          | :----: |
-| Custom Item Templates     | ✅              | ✅     |
-| Modify Item Attributes    | ✅              | ✅     |
-| Socket Gems               | ✅              | ✅     |
-| Language Support          | ✅              | ✅     |
-| Plugin Integrations.      | ✅              | ✅     |
-| Create Custom Attributes  | Predefined List | ✅     |
-| Create Custom Tiers       | Predefined List | ✅     |
-| Configurable Set Bonuses  | ❌              | ✅     |
-| Item Generator            | ❌              | ✅     |
-| Item Database             | ❌              | ✅     |
-| Item Creator GUI          | ❌              | ✅     |
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/12c76a5a-229e-4f46-a6ef-635f3f061b4c" />
+</p>
