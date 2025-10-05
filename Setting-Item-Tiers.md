@@ -16,3 +16,5 @@ These are the tiers that come preinstalled with ItemAttributes. If using the Pro
 
 ## Setting an Item Tier
 Tiers can be set by using the `/items tier bind <tier>` command. Tiers on their own don't do much, but there are properties that the tier contains (i.e. the color of it) which can be used in [Item Templates](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Modifying-Item-Templates).
+
+![Item Tier on Item](https://github.com/user-attachments/assets/31af51dd-00f6-47b7-a7df-04593e0b4ba1)
