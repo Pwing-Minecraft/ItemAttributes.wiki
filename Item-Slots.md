@@ -24,7 +24,7 @@ By using the `/items slot bind` command, you can bind a slot to an item. Keep in
 | Name           | Format                                                   | Example                                                    |
 |--------------- |--------------------------------------------------------- |----------------------------------------------------------- |
 | Attribute      | /items slot bind attribute <attribute_name> <value>      | /items slot bind attribute damage 5                        |  
-| Attribute List | /items slot bind attribute [<attribute_name> <value>...] | /items slot bind attribute_list damage 5 critical chance 3 |
+| Attribute List | /items slot bind attribute [<attribute_name> \<value>...] | /items slot bind attribute_list damage 5 critical chance 3 |
 | Spell          | /items slot bind spell <spell name>                      | /items slot bind spell blink                               |  
 
 ## Removing Slots
