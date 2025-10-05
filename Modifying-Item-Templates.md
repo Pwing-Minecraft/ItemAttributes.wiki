@@ -61,6 +61,11 @@ lore:
       displayed-slot-types: [attribute, attribute_list]
 ```
 
+## Lore Requirements
+As seen in some of the built-in examples, it is possible to conditionally render certain lore lines. For instance, it would not make sense to render the item tier in the event none is specified.
+
+See the [Item Requirements](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Requirements) page for information on how item requirements work. 
+
 ## Item Template Variables
 | Variable Name               | Description                                                                          | Format                |       
 |---------------------------- |------------------------------------------------------------------------------------- | --------------------- |
