@@ -16,3 +16,6 @@
 - [Generating Custom Items](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Generating-Custom-Items)
 - [Item Database](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Database)
 - [Item Creator GUI](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Creator-GUI)
+
+## Other
+- [Item Requirements](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Requirements)
