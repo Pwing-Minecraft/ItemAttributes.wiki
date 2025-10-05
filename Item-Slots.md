@@ -1,6 +1,6 @@
 **This page is for how to create item slots using the items command. If using the Pro version, an easier setup using the Item Creator GUI Can be found [here](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Creator-GUI)**
 
-This picks from the [Creating a New Item](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-a-New-Item) and [Attributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Attributes) tutorials.
+_This picks from the [Creating a New Item](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-a-New-Item) and [Attributes](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Attributes) tutorials._
 
 ## Adding Slots
 Another cool feature ItemAttributes offers is item slots. Item slots differ from general attributes in the sense that they can be occupied or simply be empty. As an example, you can have an item with an empty `attribute` item slot, which means that you can use a socket gem on it and "occupy" the slot with attributes held by that gem.
