@@ -6,8 +6,20 @@ As briefly covered in the [Creating a New Item](https://github.com/Pwing-Minecra
 ## Item Template Options
 
 ### Name _(name)_
+Controls how the name is rendered. 
 
-### Name _(name)_
+### Flags _(flags)_
+Item flags applied to the item which control which elements should be hidden. A list of item flags can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html).
+
+### Options _(options)_
+General options for how an item with this template can be used.
+| Option Key        | Description                                                                       | Default Value |
+| ----------------- | --------------------------------------------------------------------------------  | ------------- |
+| allow_renaming    | Whether items with this template can be renamed.                                  | false         |
+| render_vanilla_attributes | Whether vanilla attributes will be rendered for items with this template. | false         |
+
+### Lore _(lore)_
+Controls how the lore is rendered.
 
 ## Item Template Variables
 | Variable Name               | Description                                                                          | Format                |       
