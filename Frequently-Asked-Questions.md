@@ -4,6 +4,9 @@ ItemAttributes has both a paid version and a free version. A comparison of the t
 ### Does this plugin support my 1.8 / 1.12 server?
 No, both of these versions are old and negatively impact the level of quality we seek to offer with the ItemAttributes plugin. As of now, only 1.21.3+ is supported. We recommend you move up to 1.21 as it's very stable and supports nearly all modern plugins.
 
+### What makes this plugin stand out?
+ItemAttributes takes a different approach compared to other custom item plugins. Rather than trying to compete on all levels, it is instead designed more as a framework which integrates with many other feature-complete plugins out there. This also makes it more budget friendly than the others. A Lite version also exists which gives a snapshot into the full capability of the Pro version.
+
 ### Do I need to install any dependencies or other plugins for ItemAttributes to work?
 Nope. ItemAttributes runs all on its own without any other plugins. However, it does hook into other plugins in some scenarios if they are found.
 
