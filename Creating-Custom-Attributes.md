@@ -30,7 +30,7 @@ The slots which the attribute will work in. The following values can be used: `h
 ### Attribute Options _(attribute)_
 Handles where, when and how the attribute is applied to the player. This contains many sub-options which control this behavior.
 
-Options:
+**Options:**
 - `type`: The type of attribute. Either `vanilla` (which corresponds to the [built-in](https://minecraft.wiki/w/Attribute) vanilla keys); `external` for third party plugins; or `builtin` which has no behavior on its own, but can be used as a stored value in other cases.
 - `key`: The key of the attribute. If using `vanilla` or `external`, this will correspond to the key of the vanilla attribute, or the external one. When using `builtin`, this is the key in which the attribute value is stored.
 - `operation`: Controls how the attribute value is applied. Either `add` which adds the raw value, `percentage` which turns the attribute into a percentage, or `total_percentage` which multiples based on the modifiers amounts. Modeled closely from the vanilla [operations](https://minecraft.wiki/w/Attribute#Operations) respectively.
