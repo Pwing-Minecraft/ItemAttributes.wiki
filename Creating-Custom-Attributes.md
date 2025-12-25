@@ -28,3 +28,17 @@ The color of the attribute. Can either be a named color (i.e. green, red, etc.),
 The slots which the attribute will work in. The following values can be used: `head`, `chest`, `legs`, `feet`, `main_hand`, `off_hand)`, `body`, `all`.
 
 ### Attribute Options _(attribute)_
+Handles where, when and how the attribute is applied to the player. This contains many sub-options which control this behavior.
+
+Options:
+- `type`: The type of attribute. Either `vanilla` (which corresponds to the [built-in](https://minecraft.wiki/w/Attribute) vanilla keys); `external` for third party plugins; or `builtin` which has no behavior on its own, but can be used as a stored value in other cases.
+- `key`: The key of the attribute. If using `vanilla` or `external`, this will correspond to the key of the vanilla attribute, or the external one. When using `builtin`, this is the key in which the attribute value is stored.
+- `operation`: Controls how the attribute value is applied. Either `add` which adds the raw value, `percentage` which turns the attribute into a percentage, or `total_percentage` which multiples based on the modifiers amounts. Modeled closely from the vanilla [operations](https://minecraft.wiki/w/Attribute#Operations) respectively.
+- `modifier-expression` - Operations ran on the modifier value, allowing for more complex operations. Supports various math expressions (see defense attribute).
+- `event` - When the attribute should be applied. Typically useful for `builtin` attributes where the stored attribute value should be applied somewhere.
+
+**Event List:**
+- `entity_damage` - Called when a player deals damage. Lets you increase or decrease damage dealt.
+- `entity_take_damage` - Called when an entity takes damage. Lets you increase or decrease the amount of damage an entity takes.
+- `projectile_launch` - Called when a projectile launches. Lets you increase or decrease the amount of damage a projectile deals.
+- `regen` - Called when a player heals. Lets you control how much a player heals or loses health.
