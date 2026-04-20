@@ -10,6 +10,9 @@ ItemAttributes takes a different approach compared to other custom item plugins.
 ### Do I need to install any dependencies or other plugins for ItemAttributes to work?
 Nope. ItemAttributes runs all on its own without any other plugins. However, it does hook into other plugins in some scenarios if they are found.
 
+### I've added attributes, but I cannot see them. What is happening?
+The first step in creating an item is applying a template. This controls how the item attributes are rendered and how various properties are applied. See the [Creating a New Item](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Creating-a-New-Item) page for more information.
+
 ### I want to change the messages in the plugin, how do I do that?
 There is a `messages.yml` file generated when using this plugin which allow for changing all user-facing messages. However, when using the Lite version, all attributes and tiers are built into the plugin, and cannot be changed. If using the Pro version though, these are all fully configurable in `attributes.yml` and `tiers.yml` respectively.
 
