@@ -141,6 +141,8 @@ sets:
               value: 2
 ```
 
+<img width="367" height="401" alt="image" src="https://github.com/user-attachments/assets/15fd143a-8fb6-496e-9ac4-47631fdcde16" />
+
 ## Binding a Set Piece to an Item
 
 After creating your set, reload the plugin and bind a piece to the item in your hand:
