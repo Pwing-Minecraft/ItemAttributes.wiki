@@ -4,8 +4,8 @@
 
 The item generator uses two sections in `item-generator.yml`:
 
-- `generators:` = variable pools (random values)
-- `items:` = item templates that consume those variables
+- `generators:` - variable pools (random values)
+- `items:` - item templates that consume those variables
 
 At generation time, one value is selected from each generator list and injected into `%placeholder%` tokens in the item template.
 
