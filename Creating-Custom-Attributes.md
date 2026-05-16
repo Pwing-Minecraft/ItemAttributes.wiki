@@ -5,6 +5,15 @@ _This picks up from the [Attributes](https://github.com/Pwing-Minecraft/ItemAttr
 ## Attribute Options
 These cover all the options which are configurable with attributes. Any of the built-in attributes can be modified, removed and new ones can easily be added.
 
+### ID
+The ID of the attribute. This is the key used under the `attributes:` section in `attributes.yml`, and is also the value used when binding an attribute to an item.
+
+Example:
+```yaml
+attributes:
+  smite:
+```
+
 ### Name _(name)_
 The name of the attribute.
 
@@ -18,14 +27,26 @@ The type of attribute. There are two options:
 
 ### Display _(display)_
 The lore line which is rendered in the item. There are placeholders which can be used here:
-- `%operator% - The rendered operator displayed based on the value of the attribute. If the number is positive, a `+` will be shown, and a `-` when negative.
-- %value% - The displayed value of the attribute.
+- `%operator%` - The rendered operator displayed based on the value of the attribute. If the number is positive, a `+` will be shown, and a `-` when negative.
+- `%value%` - The displayed value of the attribute.
+
+Example:
+```yaml
+display: "<yellow>%operator%%value% Smite</yellow>"
+```
 
 ### Color _(color)_
-The color of the attribute. Can either be a named color (i.e. green, red, etc.), or a hex code (i.e. `#d52b2b`)
+The color of the attribute. Can either be a named color (i.e. `green`, `red`, etc.), or a hex code (i.e. `#d52b2b`).
 
 ### Slots _(slots)_
-The slots which the attribute will work in. The following values can be used: `head`, `chest`, `legs`, `feet`, `main_hand`, `off_hand)`, `body`, `all`.
+The slots which the attribute will work in. The following values can be used: `head`, `chest`, `legs`, `feet`, `main_hand`, `off_hand`, `body`, `all`.
+
+Example:
+```yaml
+slots:
+  - main_hand
+  - off_hand
+```
 
 ### Attribute Options _(attribute)_
 Handles where, when and how the attribute is applied to the player. This contains many sub-options which control this behavior.
@@ -42,3 +63,80 @@ Handles where, when and how the attribute is applied to the player. This contain
 - `entity_take_damage` - Called when an entity takes damage. Lets you increase or decrease the amount of damage an entity takes.
 - `projectile_launch` - Called when a projectile launches. Lets you increase or decrease the amount of damage a projectile deals.
 - `regen` - Called when a player heals. Lets you control how much a player heals or loses health.
+
+## Example
+```yaml
+attributes:
+  smite:
+    name: Smite
+    type: integer
+    description: Adds smite to the player.
+    display: "<yellow>%operator%%value% Smite</yellow>"
+    color: yellow
+    slots:
+      - main_hand
+      - off_hand
+    attribute:
+      type: builtin
+      key: "itemattributes:smite"
+      operation: add
+      event: entity_damage
+    requirements:
+      - requires_entity:
+          types:
+            - bogged
+            - drowned
+            - husk
+            - phantom
+            - skeleton
+            - skeleton_horse
+            - stray
+            - wither
+            - wither_skeleton
+            - zoglin
+            - zombie
+            - zombie_horse
+            - zombie_villager
+            - zombified_piglin
+```
+
+## Builtin Attribute Example
+Builtin attributes can be used to store a value and apply it later through an event.
+
+```yaml
+attributes:
+  regen:
+    name: Regen
+    type: integer
+    description: Adds health regen to the player.
+    display: "<light_purple>%operator%%value% Regen</light_purple>"
+    color: light_purple
+    slots:
+      - body
+    attribute:
+      type: builtin
+      key: "itemattributes:regen"
+      operation: add
+      modifier-expression: "%value%/3"
+      event: regen
+```
+
+## Binding Attributes
+An attribute can be bound to the item in your hand with the following command:
+
+```text
+/attributes bind <attribute_id> <value>
+```
+
+Example:
+```text
+/attributes bind smite 15
+```
+
+## Reloading
+After editing `attributes.yml`, reload the plugin for the changes to apply.
+
+```text
+/items reload
+```
+
