@@ -21,7 +21,10 @@ Once categories exist on the page:
 
 <img width="546" height="356" alt="image" src="https://github.com/user-attachments/assets/a358fb5a-11e2-41cb-9b0c-0d2bc309e27d" />
 
+
 The **Add Category** button remains available.
+
+
 <img width="481" height="348" alt="image" src="https://github.com/user-attachments/assets/1e088de3-dc56-4b78-916a-11076471e185" />
 
 ## Adding Items
