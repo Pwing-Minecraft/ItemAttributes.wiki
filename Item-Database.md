@@ -2,14 +2,8 @@
 
 _This page covers the Item Database workflow and menu behavior._
 
-## Opening the Database
-Use:
-
-```text
-/items database
-```
-
-This opens the root database page.
+## Overview
+To open the database, run `/items database`.
 
 <img width="357" height="454" alt="image" src="https://github.com/user-attachments/assets/54f5f2fa-c36f-4fd1-9d65-c543f49064cf" />
 
