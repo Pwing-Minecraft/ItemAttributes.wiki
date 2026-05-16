@@ -1,6 +1,6 @@
 **This feature is part of the Pro version and requires a purchase of this plugin from SpigotMC.**
 
-_This picks up from the [Setting Item Tiers](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Setting-Item-Tiers) tutorial which contains a general overview of the built-in tiers.
+_This picks up from the [Setting Item Tiers](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Setting-Item-Tiers) tutorial which contains a general overview of the built-in tiers._
 
 ## Tier Options
 These cover all the options which are configurable with tiers. Any of the built-in tiers can be modified, removed and new ones can easily be added.
