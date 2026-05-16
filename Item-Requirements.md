@@ -32,7 +32,7 @@ requirements:
 Multiple requirements are combined with **AND** logic (all listed requirements must pass).
 
 ## Where Requirements Can Be Used
-Some requirements work everywhere, and some only work in specific situations:
+Some requirements work everywhere and some only work in specific situations:
 
 - **Works everywhere**: `requires_attribute`, `requires_skill`
 - **Item-only checks**: `requires_component`, `requires_item`
