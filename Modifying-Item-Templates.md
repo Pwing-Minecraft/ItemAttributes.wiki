@@ -6,7 +6,7 @@ As briefly covered in the [Creating a New Item](https://github.com/Pwing-Minecra
 ## Item Template Options
 
 ### Name _(name)_
-Controls how the name is rendered. 
+Controls how the name is rendered.
 
 ### Flags _(flags)_
 Item flags applied to the item which control which elements should be hidden. A list of item flags can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html).
@@ -64,7 +64,7 @@ lore:
 ## Lore Requirements
 As seen in some of the built-in examples, it is possible to conditionally render certain lore lines. For instance, it would not make sense to render the item tier in the event none is specified.
 
-See the [Item Requirements](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Requirements) page for information on how item requirements work. 
+See the [Item Requirements](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Item-Requirements) page for information on how item requirements work.
 
 ## Item Template Variables
 | Variable Name               | Description                                                                          | Format                |       
