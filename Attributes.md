@@ -7,13 +7,14 @@ These are the attributes that come preinstalled with ItemAttributes. If using th
 
 | Display Name     | Key (for use in command)                 | Description                                    |
 |----------------- |----------------------------------------- |----------------------------------------------- |
-| Health           | max_health                               | Adds health to the player.                     |
-| Damage           | attack_damage                            | Adds damage to the player.                     |
+| Health           | health                                   | Adds health to the player.                     |
+| Damage           | damage                                   | Adds damage to the player.                     |
 | Critical Damage  | critical_damage                          | Adds critical damage to the player.            |
 | Critical Chance  | critical_chance                          | Adds chance that critical damage will be done. |
 | Regen            | regen                                    | Adds health regen to the player.               |
-| Speed            | movement_speed                           | Adds speed to the player.                      |
-| Jump             | jump_strength                            | Adds jump boost to the player.                 |
+| Lifesteal        | lifesteal                                | Heals based on damage dealt.                   |
+| Speed            | speed                                    | Adds speed to the player.                      |
+| Jump             | jump                                     | Adds jump boost to the player.                 |
 | Armor            | armor                                    | Adds additional armor to the player.           |
 | Defense          | defense                                  | Adds protection to the player.                 |
 | Mana Capacity    | mana_capacity (Requires MagicSpells)     | Adds mana to the player.                       |
@@ -21,6 +22,8 @@ These are the attributes that come preinstalled with ItemAttributes. If using th
 
 ## Adding Attributes
 Attributes can be added by using the `/attributes bind <attribute> <value>` command. Picking up from the earlier example, running `/attributes bind damage 5` while holding our diamond sword will bind the damage attribute to the sword, leading to it dealing +5 more damage.
+
+You can also use `/attributes list` to view all loaded attribute keys and `/attributes iteminfo` to inspect the attributes currently bound to the item in your hand.
 
 ![Attributes on Item](https://github.com/user-attachments/assets/1296bac8-afaf-4f8c-87ae-08d705167fe6)
 
