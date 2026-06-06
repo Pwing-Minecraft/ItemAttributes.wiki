@@ -6,7 +6,7 @@ Here you'll be able to find everything you need to know about using the Item Att
 
 ## Downloads
 [**Compare:** Pro vs Lite](https://github.com/Pwing-Minecraft/ItemAttributes/wiki/Pro-vs-Lite)
-- Pro version: _(pending)_
+- Pro version: https://www.spigotmc.org/resources/itemattributes-pro.135516/
 - Lite version: https://modrinth.com/plugin/item-attributes 
 
 ## Getting Started
